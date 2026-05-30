@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html class="bungee-regular CRbg" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>STEM</title>
+    <link rel="stylesheet" href="myStyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/palmtree.png">
+    <style>
+        .two-column {
+            display: flex;
+            gap: 0px;
+            margin-bottom: 20px;
+        }
+        
+        .two-column > div {
+            flex: 1;
+        }
+        
+        .four-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0px;
+            margin-bottom: 30px;
+        }
+        
+        .qr-note, .zoom-note, .phrase-label {
+            font-style: italic;
+            font-size: 12px;
+            text-align: center;
+            color: #666;
+            margin-top: 10px;
+        }
+        
+        .phrase-label {
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="personal.html">Personal</a></li>
+            <li><a href="math.html">Math</a></li>
+            <li><a href="physics.html">Physics</a></li>
+            <li><a href="CS.html">CS</a></li>
+            <li><a href="STEM.html">STEM</a></li>
+            <li><a href="HUM.html">Humanities</a></li>
+            <li><a href="lang.html">Language</a></li>
+            <li><a href="STEMII.html">STEMII</a></li>
+        </ul>
+    </nav>
+    
+    <div>
+        <h1>STEM I</h1>
+    </div>
+
+    <!-- Short Course Description -->
+    <div class="common white">
+        <h2>Summary</h2>
+        <p>STEM I is taught by Dr. Crowthers. Students learn how to effectively pull information from research articles, conduct their own research, and write research proposals. The biggest part of STEM I is the independent research process, where students conduct research on a topic they’re very interested in. In December, there is the December Fair that displays a student’s preliminary data. In February, there is the February Fair in WPI. Students who do well are sent to WRSEF, MSEF, and sometimes even ISEF .</p>
+    </div>
+
+    <!-- Overview -->
+    <div class="common white">
+        <h2>Overview</h2>
+        <p>Antibiotic resistance is a growing global health crisis, with millions of deaths annually and limited treatment options. Bacteriophage therapy offers a promising alternative, but the complex interactions between phages, bacteria, and antibiotics are not well understood. This research addresses critical gaps in current approaches by developing an integrated mathematical model that combines computational simulations with experimental validation to predict population dynamics under combined treatment scenarios. Results show that combining phages with antibiotics leads to oscillations in bacterial populations, while phages alone eliminate bacterial populations and antibiotics alone lead to a rise in resistant bacteria levels.</p>
+    </div>
+    
+    <!-- Abstracts Section -->
+    <div class="two-column">
+        <div class="common white">
+            <h2>ABSTRACT</h2>
+            <p>Antibiotic resistance is one of the biggest health threats right now, with 1.27 million people being directly killed by it in 2019. While bacteriophage therapy has emerged as an alternative to antibiotics, the dynamics between phages, bacteria, and antibiotics remain poorly understood. Current research often suffers significant limitations: math models often lack experimental validation, and empirical phage studies don’t provide a quantitative and predictive framework. This project addresses these gaps by developing an integrated computational-experimental approach to create a mathematical model and validate it. We propose to create this mathematical model using ordinary differential equations to simulate the population dynamics of both susceptible and resistant bacteria when being pressured by both the phages and antibiotics. The model will be implemented in both a deterministic and stochastic framework, and parameter values for E. coli and T7-like phages will be taken from literature. The model will later be validated through experimental testing which will find the population of susceptible and resistant bacteria after a week in vitro with phages and antibiotics. This research represents a shift from traditional single-disciplinary approaches toward an integrated approach that combines both mathematical rigor and biological experimentation.</p>
+        </div>
+        <div class="common white">
+            <h2>Graphical ABSTRACT</h2>
+            <img src="images/VisualAbstract.png" alt="Visual Abstract" style="width: 100%; height: auto;">
+        </div>
+    </div>
+
+    <!-- Research Proposal -->
+    <a href="ResearchProposal.HTML"> 
+        <div class="common white">
+            <h2>Research Proposal</h2>
+        </div>
+    </a>
+
+    <!-- Phrases Section -->
+    <div class="two-column">
+        <div class="common white">
+            <h2>Research Question</h2>
+            <p>How do bacteriophages influence bacterial populations under antibiotic pressure?</p>
+        </div>
+        <div class="common white">
+            <h2>Hypothesis</h2>
+            <p>Bacteriophages will reduce bacterial populations under antibiotic treatment, but resistance will persist due to phage-mediated transduction spreading antibiotic resistance genes.</p>
+        </div>
+    </div>
+
+    <!-- Background Section -->
+    <div class="two-column">
+        <div class="common white">
+            <image src="images/VisualIntro.png" alt="Visual Intro" style="width: 100%; height: auto;">
+        </div>
+        <div class="common white">
+            <h2>Background</h2>
+            <iframe src="docs/Thesis_GrantIntro.pdf#view=FitH" style="width: 100%; height: 560px; border: none;"></iframe>
+        </div>
+    </div>
+    
+    
+
+    <!-- Procedure Section -->
+    <div class="two-column">
+        <div class="common white">
+            <h2>Methodology Infographic</h2>
+            <image src="images/VisualMethods.png#view=FitH" alt="Visual Methodology" style="width: 100%; height: auto;">
+        </div>
+        <div class="common white">
+            <h2>Methodology</h2>
+            <iframe src="docs/Methodology.pdf#view=FitH" style="width: 100%; height: 700px; border: none;"></iframe>
+        </div>
+    </div>
+    
+    <!-- Analysis -->
+    <div class="common white">
+        <h2>Figures and Analysis</h2>
+        <iframe src="docs/ResultsAndAnalysis.pdf#view=FitH" style="height: 560px; width:70%; display: block; margin: 0 auto;"></iframe>
+    </div>
+
+    <!-- Discussion/Conclusion -->
+    <div class="common white">
+        <h2>Discussion</h2>
+        <iframe src="docs/Discussion.pdf#view=FitH" style="width: 70%; height: 560px; border: none; display: block; margin: 0 auto;"></iframe>
+    </div>
+
+    <div class="common white">
+        <h2>Conclusions</h2>
+        <iframe src="docs/Conclusions.pdf#view=FitH" style="width: 70%; height: 560px; border: none; display: block; margin: 0 auto;"></iframe>
+    </div>
+
+    
+    <!-- References -->
+    <div class="common white">
+        <h2>References</h2>
+        <iframe src="docs/References.pdf#view=FitH" style="width: 70%; height: 560px; display: block; margin: 0 auto;"></iframe>
+    </div>
+
+    <!-- Fab Poster PDF -->
+    <div class="common white">
+        <h2>February Fair Poster</h2>
+        <iframe src="docs/YanFinalPoster.pdf#view=FitH" style="width: 100%; height: 450px;"></iframe>
+    </div>
+</body>
+</html>
